@@ -13,8 +13,7 @@
 | AI サーバ | MS-S1 MAX |
 | クライアント | 開発・テスト実行用 Windows11 機 |
 
-また MS-S1 MAX には、新規に SSD (2TB) を用意する。そして OS のインストール後は、以下のような構成になる。ただし AI サーバ としては、<br>
-スロット2 の Windows は使わない。
+また MS-S1 MAX には、新規に SSD (2TB) を用意する。そして OS のインストール後は、以下のような構成になる。ただし AI サーバ としては、スロット2 の Windows は使わない。
 
 | スロット | 既存/新規 SSD | インストール OS |
 | --- | --- | --- |
@@ -136,7 +135,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 ### 3-3. 26H2 へのアップデート
 
-※ 私の MS-S1 MAX では、初期設定したばかりの Windowes11 は 24H2 となっていた。2026年11月現在、最新の Windowes11 は 26H2 のはず。
+※ 私の MS-S1 MAX では、初期設定したばかりの Windowes11 は 24H2 となっていた。2026年11月現在、最新の Windowes11 は<br>
+　 26H2 のはず。
 
 #### 3-3-1. インストールアシスタントのダウンロード＆実行
 
@@ -233,8 +233,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 ### 7-1. 再装着
 
-- 先程外した元の SSD (Windows インストール済みの SSD) を、2番目の M.2 スロット に装着する。2番目のスロットは 1番目より動作速度が<br>
-遅いので注意。
+- 先程外した元の SSD (Windows インストール済みの SSD) を、2番目の M.2 スロット に装着する。2番目のスロットは 1番目より<br>
+動作速度が遅いので注意。
 
 ### 7-2. 後処理
 
@@ -420,8 +420,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 9-3-4. モデルパスの指定 (.env ファイルの作成)
 
-- 毎回コマンドで HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models と打つ手間を省くため、.env ファイル (新規ファイル) に<br>
-モデルの保存場所を書き込んでおく。
+- 毎回コマンドで HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models と打つ手間を省くため、.env ファイル<br>
+(新規ファイル) にモデルの保存場所を書き込んでおく。
   ```
   cd ~/work/halogen-flash-server
   echo "HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models" > .env
@@ -617,7 +617,7 @@ https://cherryai.com/download
 **次に進みましょう。**
 
 > [!NOTE]
-> 以降、AIサーバ(今まで設定してきた Ubuntu 環境の PC) と、クライアント PC (Windows 11) の 2台の PC 上で作業する。
+> 以降、AIサーバ(今まで設定してきた Ubuntu 環境の PC) と、クライアント PC (Windows 11) の 2台の PC 上で作業する。<br>
 > なお クライアント PC の Windows は、「AIサーバ内、別パーテーションの Windows」では無く、まったく別の PC のことなので注意。
 
 <br>
@@ -637,7 +637,7 @@ https://cherryai.com/download
    hostname
    ```
 
-   - Windows 11 側から "<ホスト名>.local" で直接アクセスできる。すなわち仮にホスト名が ubuntu-server だった場合、ubuntu-server.local となる。<br>
+   - Windows 11 側から "<ホスト名>.local" で直接アクセスできる。すなわち仮にホスト名が ubuntu-server だった場合、<br>ubuntu-server.local となる。
 (以後、ubuntu-server.local を例として説明)
 
 3. パッケージ openssh-server の導入
@@ -697,15 +697,15 @@ https://cherryai.com/download
 9.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
 10. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
 11. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
-12. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を "Noto Sans JP" 等に<br>
-変更して、"戻る" を押す。
+12. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を<br>
+"Noto Sans JP" 等に変更して、"戻る" を押す。
 13. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
 
 ## 14. Cline (VS Code 拡張機能版) のインストール＆設定<br>　 (クライアント Windows の VS Code 上)
 
 - Visual Studio Code (以後 VS Code) は既にインストール済みとする。
-- Cline は "IDE 拡張機能版" の他に、CLI 版 や デスクトップ版 等がある。また "IDE 拡張機能版" も各 IDE 毎に分かれているが、ここでは<br>
-VS Code 版 を使う。
+- Cline は "IDE 拡張機能版" の他に、CLI 版 や デスクトップ版 等がある。また "IDE 拡張機能版" も各 IDE 毎に分かれているが、<br>
+ここでは VS Code 版 を使う。
 
 ### 14-1. VS Code の起動
 
