@@ -41,7 +41,7 @@
 | AI サーバ (Ubuntu SSD) | Halogen Qwen3.8-Flash-Next (モデル)<br>halogen-flash-server (エンジン)<br>openssh-server (SSH サーバ) |
 | クライアント | Visual Studio Code (コード エディター)<br>Cline (コーディングエージェント) |
 
-また AI サーバ と クライアント に対し、下記のソフトウェアもインストールしていくことにする。
+また AI サーバ と クライアント に対し、下記ソフトウェアのインストールも行う。
 
 | ソフトウェア | 説明 |
 | --- | --- |
@@ -119,7 +119,7 @@
 #### 3-2-1. Minisforum 製品サポートのページを開く
 
 - 下記のページを開く。<br>
-<https://www.minisforum.com/ja/pages/product-info>
+  <https://www.minisforum.com/ja/pages/product-info>
 
 #### 3-2-2.ドライバーパッケージ のダウンロード＆実行
 
@@ -142,7 +142,7 @@
 #### 3-3-1. インストールアシスタントのダウンロード＆実行
 
 1. 下記の "Windows 11 インストールアシスタント" ページを開く。<br>
-<https://www.microsoft.com/ja-jp/software-download/windows11>
+   <https://www.microsoft.com/ja-jp/software-download/windows11>
 
 2. "Windows 11 インストール アシスタント" の "今すぐダウンロード" をクリック。
 3. ダウンロードしたファイルを実行する。
@@ -152,8 +152,7 @@
 ※ (私の MS-S1-MAX では) 一気には 26H2 に出来なかったので、まずは 25H2 にする。
 
 1. 下記のページを開くと、下記のダウンロードが走る。KB5054156 x64 (Intel、AMD CPU用)<br>
-<https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fa84cc49-18b2-4c26-b389-90c96e6ae0d2/public/windows11.0-kb5054156-x64_a0c1638cbcf4cf33dbe9a5bef69db374b4786974.msu>
-
+   <https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fa84cc49-18b2-4c26-b389-90c96e6ae0d2/public/windows11.0-kb5054156-x64_a0c1638cbcf4cf33dbe9a5bef69db374b4786974.msu>
 2. ダウンロードしたファイルを実行する。
 3. 再起動後、"スタート" > "設定" > "システム" > "バージョン情報" を開く。
 4. "Windows の情報" の "バージョン" の値が、25H2 になっていれば OK。
@@ -162,8 +161,7 @@
 #### 3-3-3. 26H2 へのアップデート
 
 1. 下記のページを開くと、下記のダウンロードが走る。KB5121794 x64 (Intel、AMD CPU用)<br>
-<https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/94520a88-858f-4832-a57d-7211f6d84a4e/public/Windows11.0-KB5121794-x64_5e20a3cce48d6611b16bdec42b07167f5456586a.msu>
-
+   <https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/94520a88-858f-4832-a57d-7211f6d84a4e/public/Windows11.0-KB5121794-x64_5e20a3cce48d6611b16bdec42b07167f5456586a.msu>
 2. ダウンロードしたファイルを実行する。
 3. 再起動後、"スタート" > "設定" > "システム" > "バージョン情報" を開く。
 4. "Windows の情報" の "バージョン" の値が、26H2 になっていれば OK。
@@ -171,27 +169,23 @@
 
 ## 4. Ubuntu 26.04.1 LTS インストーラの作成<br>(Windows 上)
 
-1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い<br>(※中身のデータはすべて消去される)
-
+1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い。<br>(※中身のデータはすべて消去される)
 2. 下記から ISO ファイル (Desktop image) をダウンロード。<br>
-<https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso>
-
-1. Rufus (標準)を下記からダウンロードする。<br>
-<https://rufus.ie/ja/#download>
-
-1. USB メモリを、USB 3 以上のポートに接続する。
-2. rufus-X.XX.exe をダブルクリックで起動。
-3. "デバイス" 欄で、先ほど挿した USB メモリが選択されていることを確認。
-4. "ブートの種類" の右側にある "選択" ボタンを押し、事前にダウンロードしておいた<br>Ubuntu 26.04.1 の ISO ファイルを選ぶ。
-5. その他の設定は、通常 変更しなくて良い。
-6. "スタート" ボタンをクリック。
-7.  ステータスバーが "準備完了 (READY)" になり、緑色がいっぱいになったら作成完了。<br>Rufus を閉じて USB メモリを安全に取り外す。
+   <https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso>
+3. Rufus (標準)を下記からダウンロードする。<br>
+   <https://rufus.ie/ja/#download>
+4. USB メモリを、USB 3 以上のポートに接続する。
+5. rufus-X.XX.exe をダブルクリックで起動。
+6. "デバイス" 欄で、先ほど挿した USB メモリが選択されていることを確認。
+7. "ブートの種類" の右側にある "選択" ボタンを押し、事前にダウンロードしておいた<br>Ubuntu 26.04.1 の ISO ファイルを選ぶ。
+8. その他の設定は、通常 変更しなくて良い。
+9. "スタート" ボタンをクリック。
+10. ステータスバーが "準備完了 (READY)" になり、緑色がいっぱいになったら作成完了。<br>Rufus を閉じて USB メモリを安全に取り外す。
 
 ## 5. Ubuntu 用 "M2 NVMe SSD" への交換
 
 1. 下記のページを開く。<br>
-<https://www.minisforum.com/ja/pages/product-info>
-
+   <https://www.minisforum.com/ja/pages/product-info>
 2. MS-S1 MAX の "ユーザーマニュアル" をダウンロード＆実行。
 3. ダウンロードファイルの中から日本語マニュアルを開く。
 4. SSD 交換の項目があるので、元の SSD (Windows インストールの SSD) を外し、空の SSD<br>(Ubuntu インストール用) を取り付ける。
@@ -592,26 +586,25 @@ docker compose run --rm engine bench mtp 256 low 1
 ここでは、Cherry Studio を使う。(halogen-flash-server は起動しておくこと。10-1. や 10-4-1. を参照)
 
 1. 下記のページを開く。
-<https://cherryai.com/download>
-
-1. "Linux・x64" > "Dev Version" 上で、ダウンロードボタンをクリック。
-2. ダウンロードしたファイルを開いて、アプリセンター上で "インストール" をクリック。
-3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、
+   <https://cherryai.com/download>
+2. "Linux・x64" > "Dev Version" 上で、ダウンロードボタンをクリック。
+3. ダウンロードしたファイルを開いて、アプリセンター上で "インストール" をクリック。
+4. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、
 "Set up another provider" を選択。
-4. "設定" ボタンをクリック。
-5. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
+5. "設定" ボタンをクリック。
+6. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
     - API キー： 任意の文字列 (例： dummy)
     - API ホスト： http://localhost:8731/v1
-6. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
+7. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
     - Model ID： halogen
     - Model Name： Halogen Qwen3.8 Flash Next
     - Group Name： halogen
-7. 画面右上のトグルボタンを ON にして、"Next" ボタンをクリック。
-8. 次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
-9.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
-10. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
-11. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
-12. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
+8. 画面右上のトグルボタンを ON にして、"Next" ボタンをクリック。
+9. 次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
+10.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
+11. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
+12. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
+13. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
 
 <br>
 
@@ -678,28 +671,27 @@ docker compose run --rm engine bench mtp 256 low 1
    - "SSH トンネルの実行" をしておくこと。(12-2. の 3. を参照)
 
 1. 下記のページを開く。<br>
-<https://cherryai.com/download>
-
-1. "Windows・x64" > "Download Windows Standard" ボタンをクリック。
-2. ダウンロードしたファイルを開いて、"インストール" をクリック。
-3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、
+   <https://cherryai.com/download>
+2. "Windows・x64" > "Download Windows Standard" ボタンをクリック。
+3. ダウンロードしたファイルを開いて、"インストール" をクリック。
+4. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、
 "Set up another provider" を選択。
-4. "設定" ボタンをクリック。
-5. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
+5. "設定" ボタンをクリック。
+6. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
     - API キー： 任意の文字列 (例： dummy)
     - API ホスト： http://localhost:8731/v1
-6. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
+7. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
     - Model ID： halogen
     - Model Name： Halogen Qwen3.8 Flash Next
     - Group Name： halogen
-7. 画面右上のトグルボタンを ON にして、"Next "ボタンをクリック。
-8.  次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
-9.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
-10. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
-11. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
-12. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を
+8. 画面右上のトグルボタンを ON にして、"Next "ボタンをクリック。
+9. 次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
+10. 左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
+11. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
+12. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
+13. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を
 "Noto Sans JP" 等に変更して、"戻る" を押す。
-13. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
+14. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
 
 ## 14. Cline (VS Code 拡張機能版) のインストール＆設定<br>　 (クライアント Windows の VS Code 上)
 
@@ -734,7 +726,7 @@ IDE 毎に分かれているが、ここでは VS Code 版 を使う。
 
 <br>
 
-**これで、**(サーバクライアント方式の) **ローカル LLM によるコード生成 の作業が出来るようになりました。**<br>
+**これで、**(サーバクライアント方式の) **ローカル LLM によるコード生成 の作業が出来るようになりました。**
 (マトモに使えるかどうかは、これから検証予定。。。)
 <br>
 
