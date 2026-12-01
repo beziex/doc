@@ -425,7 +425,7 @@
 ### 9-4. Docker 関連の設定
 
 (参考)<br>
-<https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository>
+<https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository> <br>
 <https://tukumolog.com/ubuntu-docker-compose-install-2026/>
 
 1. 古い Docker 環境の削除
