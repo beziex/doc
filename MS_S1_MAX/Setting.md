@@ -167,7 +167,7 @@
 4. "Windows の情報" の "バージョン" の値が、26H2 になっていれば OK。
 5. 再度、新たなアップデートが無くなるまで、Windows Update を繰り返す。
 
-## 4. Ubuntu 26.04.1 LTS インストーラの作成<br>(Windows 上)
+## 4. Ubuntu 26.04.1 LTS インストーラの作成<br>　 (Windows 上)
 
 1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い。<br>(※中身のデータはすべて消去される)
 2. 下記から ISO ファイル (Desktop image) をダウンロード。<br>
@@ -282,7 +282,7 @@
 
 <br>
 
-## 8. (オマケ) Chrome のインストールおよび<br>AI モードの有効化
+## 8. (オマケ) Chrome のインストールおよび<br>　 AI モードの有効化
 
 私は Chrome 上で Google AI モード を使うことが多いので、Ubuntu でも同じようにしたい。<br>そのため以下の操作を行う。
 
@@ -310,7 +310,7 @@
 
 3. 再起動後、Ubuntu 上の Chrome のアドレス欄に "AI モード" が表示されることを確認。
 
-## 9. Halogen Qwen3.8-Flash-Next と halogen-flash-server の作業
+## 9. Halogen Qwen3.8-Flash-Next と halogen-flash-server<br>　 の作業
 
 ### 9-1. 事前作業
 
@@ -424,7 +424,7 @@
 
 ### 9-4. Docker 関連の設定
 
-(参考)
+(参考)<br>
 <https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository>
 <https://tukumolog.com/ubuntu-docker-compose-install-2026/>
 
@@ -585,7 +585,7 @@ docker compose run --rm engine bench mtp 256 low 1
 
 ここでは、Cherry Studio を使う。(halogen-flash-server は起動しておくこと。10-1. や 10-4-1. を参照)
 
-1. 下記のページを開く。
+1. 下記のページを開く。<br>
    <https://cherryai.com/download>
 2. "Linux・x64" > "Dev Version" 上で、ダウンロードボタンをクリック。
 3. ダウンロードしたファイルを開いて、アプリセンター上で "インストール" をクリック。
@@ -664,7 +664,7 @@ docker compose run --rm engine bench mtp 256 low 1
     - 立ち上げたままとしておくこと。(最小化しておくことは OK)
     - **バッチファイルにしておくと便利。**
 
-## 13. チャットによる動作確認 (クライアント側 Windows 上)
+## 13. チャットによる動作確認 (クライアント側<br>　 Windows 上)
 
 - こちらも、Cherry Studio を使う。
    - halogen-flash-server を起動しておくこと。(10-1. や 10-4-1. を参照)
