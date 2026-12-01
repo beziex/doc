@@ -1,4 +1,4 @@
-# MS-S1 MAX & Halogen のサーバ機と、Cline クライアント機の構築
+# MS-S1 MAX & Halogen のサーバ機と、Cline<br>クライアント機の構築
 
 本稿はローカル LLM でコード生成を行うための、ハードウェア＆ソフトウェアの設定について記したものである。
 
@@ -33,7 +33,7 @@
 
 ### 1-2. 主要ソフトウェア (OS 以外)
 
-最終的に、**AI サーバ機 (Ubuntu SSD)** と **クライアント機** には、下記のようなソフトウェアをインストールすることになる。<br>
+最終的に、**AI サーバ機 (Ubuntu SSD)** と **クライアント機** には、下記のようなソフトウェアをインストールすることになる。
 (その他、それに付随したソフトウェアのインストールも必要)
 
 | AI サーバ / クライアント | 主要ソフトウェア |
@@ -92,8 +92,9 @@
 
 #### 2-4-4. BitLocker を OFF にする
 
-※ Windows11 Pro (24H2 以降) はデフォルトで、BitLocker が ON になっている。この場合、後で "Windows インストールの SSD" を<br>
-　 1番スロットから2番に移した時 (デュアルブート時)、Windows を起動すると回復キーを聞いてきて面倒なので、OFF にしておく。
+※ Windows11 Pro (24H2 以降) はデフォルトで、BitLocker が ON になっている。この場合、後で<br>
+　 "Windows インストールの SSD" を 1番スロットから2番に移した時 (デュアルブート時)、Windows<br>
+　 を起動すると回復キーを聞いてきて面倒なので、OFF にしておく。
 
 1. "スタート" > "設定" > "プライバシーとセキュリティ" > "デバイスの暗号化" の順にクリック。
 2. "デバイスの暗号化" を OFF にする。(しばらく待たされる)
@@ -102,7 +103,7 @@
 
 ※ デュアルブートの設定時、これを行わないとうまくいかない場合がある。
 
-1. "コントロール パネル" > ("ハードウェアとサウンド") > "電源オプション" > "電源ボタンの動作を選択する"をクリック。
+1. "コントロール パネル" > ("ハードウェアとサウンド") > "電源オプション" ><br>"電源ボタンの動作を選択する"をクリック。
 2. "現在利用可能ではない設定を変更します" をクリック。
 3. "高速スタートアップを有効にする(推奨)" のチェックを外す。
 4. "変更の保存" ボタンをクリック。
@@ -118,7 +119,7 @@
 #### 3-2-1. Minisforum 製品サポートのページを開く
 
 - 下記のページを開く。<br>
-https://www.minisforum.com/ja/pages/product-info
+<https://www.minisforum.com/ja/pages/product-info>
 
 #### 3-2-2.ドライバーパッケージ のダウンロード＆実行
 
@@ -135,13 +136,13 @@ https://www.minisforum.com/ja/pages/product-info
 
 ### 3-3. 26H2 へのアップデート
 
-※ 私の MS-S1 MAX では、初期設定したばかりの Windowes11 は 24H2 となっていた。2026年11月現在、最新の Windowes11 は<br>
-　 26H2 のはず。
+※ 私の MS-S1 MAX では、初期設定したばかりの Windowes11 は 24H2 となっていた。2026年11月<br>
+　 現在、最新の Windowes11 は 26H2 のはず。
 
 #### 3-3-1. インストールアシスタントのダウンロード＆実行
 
 1. 下記の "Windows 11 インストールアシスタント" ページを開く。<br>
-https://www.microsoft.com/ja-jp/software-download/windows11
+<https://www.microsoft.com/ja-jp/software-download/windows11>
 
 2. "Windows 11 インストール アシスタント" の "今すぐダウンロード" をクリック。
 3. ダウンロードしたファイルを実行する。
@@ -151,7 +152,7 @@ https://www.microsoft.com/ja-jp/software-download/windows11
 ※ (私の MS-S1-MAX では) 一気には 26H2 に出来なかったので、まずは 25H2 にする。
 
 1. 下記のページを開くと、下記のダウンロードが走る。KB5054156 x64 (Intel、AMD CPU用)<br>
-https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fa84cc49-18b2-4c26-b389-90c96e6ae0d2/public/windows11.0-kb5054156-x64_a0c1638cbcf4cf33dbe9a5bef69db374b4786974.msu
+<https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fa84cc49-18b2-4c26-b389-90c96e6ae0d2/public/windows11.0-kb5054156-x64_a0c1638cbcf4cf33dbe9a5bef69db374b4786974.msu>
 
 2. ダウンロードしたファイルを実行する。
 3. 再起動後、"スタート" > "設定" > "システム" > "バージョン情報" を開く。
@@ -161,39 +162,39 @@ https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fa84c
 #### 3-3-3. 26H2 へのアップデート
 
 1. 下記のページを開くと、下記のダウンロードが走る。KB5121794 x64 (Intel、AMD CPU用)<br>
-https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/94520a88-858f-4832-a57d-7211f6d84a4e/public/Windows11.0-KB5121794-x64_5e20a3cce48d6611b16bdec42b07167f5456586a.msu
+<https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/94520a88-858f-4832-a57d-7211f6d84a4e/public/Windows11.0-KB5121794-x64_5e20a3cce48d6611b16bdec42b07167f5456586a.msu>
 
 2. ダウンロードしたファイルを実行する。
 3. 再起動後、"スタート" > "設定" > "システム" > "バージョン情報" を開く。
 4. "Windows の情報" の "バージョン" の値が、26H2 になっていれば OK。
 5. 再度、新たなアップデートが無くなるまで、Windows Update を繰り返す。
 
-## 4. Ubuntu 26.04.1 LTS インストーラの作成 (Windows 上)
+## 4. Ubuntu 26.04.1 LTS インストーラの作成<br>(Windows 上)
 
-1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い (※中身のデータはすべて消去される)
+1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い<br>(※中身のデータはすべて消去される)
 
-1. 下記から ISO ファイル (Desktop image) をダウンロード。<br>
-https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso
+2. 下記から ISO ファイル (Desktop image) をダウンロード。<br>
+<https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso>
 
 1. Rufus (標準)を下記からダウンロードする。<br>
-https://rufus.ie/ja/#download
+<https://rufus.ie/ja/#download>
 
 1. USB メモリを、USB 3 以上のポートに接続する。
 2. rufus-X.XX.exe をダブルクリックで起動。
 3. "デバイス" 欄で、先ほど挿した USB メモリが選択されていることを確認。
-4. "ブートの種類" の右側にある "選択" ボタンを押し、事前にダウンロードしておいた Ubuntu 26.04.1 の ISO ファイルを選ぶ。
+4. "ブートの種類" の右側にある "選択" ボタンを押し、事前にダウンロードしておいた<br>Ubuntu 26.04.1 の ISO ファイルを選ぶ。
 5. その他の設定は、通常 変更しなくて良い。
 6. "スタート" ボタンをクリック。
-7.  ステータスバーが "準備完了 (READY)" になり、緑色がいっぱいになったら作成完了。Rufus を閉じて USB メモリを安全に取り外す。
+7.  ステータスバーが "準備完了 (READY)" になり、緑色がいっぱいになったら作成完了。<br>Rufus を閉じて USB メモリを安全に取り外す。
 
 ## 5. Ubuntu 用 "M2 NVMe SSD" への交換
 
 1. 下記のページを開く。<br>
-https://www.minisforum.com/ja/pages/product-info
+<https://www.minisforum.com/ja/pages/product-info>
 
 2. MS-S1 MAX の "ユーザーマニュアル" をダウンロード＆実行。
 3. ダウンロードファイルの中から日本語マニュアルを開く。
-4. SSD 交換の項目があるので、元の SSD (Windows インストールの SSD) を外し、空の SSD (Ubuntu インストール用) を取り付ける。
+4. SSD 交換の項目があるので、元の SSD (Windows インストールの SSD) を外し、空の SSD<br>(Ubuntu インストール用) を取り付ける。
 
 ## 6. Ubuntu のインストール
 
@@ -233,12 +234,12 @@ https://www.minisforum.com/ja/pages/product-info
 
 ### 7-1. 再装着
 
-- 先程外した元の SSD (Windows インストール済みの SSD) を、2番目の M.2 スロット に装着する。2番目のスロットは 1番目より<br>
-動作速度が遅いので注意。
+- 先程外した元の SSD (Windows インストール済みの SSD) を、2番目の M.2 スロット に装着する。<br>
+2番目のスロットは 1番目より動作速度が遅いので注意。
 
 ### 7-2. 後処理
 
-(参考) https://zenn.dev/deyama_wfh/articles/671f10475c3cf0
+(参考) <https://zenn.dev/deyama_wfh/articles/671f10475c3cf0>
 
 #### 7-2-1. BIOS の起動順位の設定
 
@@ -249,12 +250,12 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 7-2-2. Ubuntu 側で GRUB を更新して Windows 11 を検出
 
-1. ターミナルで以下のコマンドを実行し、OSプロローグ (os-prober) が有効になっているか確認・更新。
+1. ターミナルで以下のコマンドを実行し、OSプロローグ (os-prober) が有効になっているか確認・<br>更新。
    ```
    sudo update-grub
    ```
 
-2. 出力に Windows Boot Manager が表示されない場合 (os-prober が無効になっている場合) は、
+2. 出力に Windows Boot Manager が表示されない場合 (os-prober が無効になっている場合) は、<br>
 以下を実行。
 
    - 2-1. /etc/default/grub をエディターで開く。
@@ -267,7 +268,8 @@ https://www.minisforum.com/ja/pages/product-info
      GRUB_DISABLE_OS_PROBER=false
      ```
 
-   - 2-3. ターミナルで以下のコマンドを実行する。出力に Windows Boot Manager が表示が出ていれば成功。
+   - 2-3. ターミナルで以下のコマンドを実行する。出力に Windows Boot Manager が表示が<br>
+     出ていれば成功。
      ```
      sudo update-grub
      ```
@@ -282,14 +284,13 @@ https://www.minisforum.com/ja/pages/product-info
 
 **次に進みましょう。**
 
-> [!NOTE]
-> 以降、(この PC では) Ubuntu 上での作業とする。(本 PC 上の Windows は放置。。。)
+> (NOTE) 以降、(この PC では) Ubuntu 上での作業とする。(本 PC 上の Windows は放置。。。)
 
 <br>
 
-## 8. (オマケ) Chrome のインストールおよび AI モードの有効化
+## 8. (オマケ) Chrome のインストールおよび<br>AI モードの有効化
 
-私は Chrome 上で Google AI モード を使うことが多いので、Ubuntu でも同じようにしたい。そのため以下の操作を行う。
+私は Chrome 上で Google AI モード を使うことが多いので、Ubuntu でも同じようにしたい。<br>そのため以下の操作を行う。
 
 ### 8-1. Chrome のインストール
 
@@ -321,18 +322,18 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 9-1-1. GPU デバイス (/dev/kfd と /dev/dri) へのアクセス権付与
 
-1. rootless Podman (一般ユーザー権限でのコンテナ実行) で Strix Halo の GPU を使うため、ログインユーザーを video と render<br>
-グループに追加する。具体的には以下のコマンドを実行すればよい。
+1. rootless Podman (一般ユーザー権限でのコンテナ実行) で Strix Halo の GPU を使うため、ログイン<br>
+ユーザーを video と render グループに追加する。具体的には以下のコマンドを実行すればよい。
    ```
    sudo usermod -aG video,render $USER
    ```
 
-2. 再起動を行う。
+1. 再起動を行う。
 
 #### 9-1-2. pipx を使った Hugging Face CLI の導入
 
-- Ubuntu 26.04 では pip install を直接叩くと externally-managed-environment エラーが発生する。システムパッケージの pipx を<br>
-使って隔離環境にインストールすること。
+- Ubuntu 26.04 では pip install を直接叩くと externally-managed-environment エラーが発生する。<br>
+システムパッケージの pipx を使って隔離環境にインストールすること。
   ```
   sudo apt update && sudo apt install -y podman pipx
   pipx ensurepath
@@ -420,7 +421,7 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 9-3-4. モデルパスの指定 (.env ファイルの作成)
 
-- 毎回コマンドで HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models と打つ手間を省くため、.env ファイル<br>
+- 毎回コマンドで HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models と打つ手間を省くため、.env ファイル
 (新規ファイル) にモデルの保存場所を書き込んでおく。
   ```
   cd ~/work/halogen-flash-server
@@ -430,8 +431,8 @@ https://www.minisforum.com/ja/pages/product-info
 ### 9-4. Docker 関連の設定
 
 (参考)
-https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
-https://tukumolog.com/ubuntu-docker-compose-install-2026/
+<https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository>
+<https://tukumolog.com/ubuntu-docker-compose-install-2026/>
 
 1. 古い Docker 環境の削除
    ```
@@ -591,11 +592,11 @@ docker compose run --rm engine bench mtp 256 low 1
 ここでは、Cherry Studio を使う。(halogen-flash-server は起動しておくこと。10-1. や 10-4-1. を参照)
 
 1. 下記のページを開く。
-https://cherryai.com/download
+<https://cherryai.com/download>
 
 1. "Linux・x64" > "Dev Version" 上で、ダウンロードボタンをクリック。
 2. ダウンロードしたファイルを開いて、アプリセンター上で "インストール" をクリック。
-3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、<br>
+3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、
 "Set up another provider" を選択。
 4. "設定" ボタンをクリック。
 5. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
@@ -616,8 +617,7 @@ https://cherryai.com/download
 
 **次に進みましょう。**
 
-> [!NOTE]
-> 以降、AIサーバ(今まで設定してきた Ubuntu 環境の PC) と、クライアント PC (Windows 11) の 2台の PC 上で作業する。<br>
+> (NOTE) 以降、AIサーバ(今まで設定してきた Ubuntu 環境の PC) と、クライアント PC (Windows 11) の 2台の PC 上で作業する。<br>
 > なお クライアント PC の Windows は、「AIサーバ内、別パーテーションの Windows」では無く、まったく別の PC のことなので注意。
 
 <br>
@@ -637,7 +637,7 @@ https://cherryai.com/download
    hostname
    ```
 
-   - Windows 11 側から "<ホスト名>.local" で直接アクセスできる。すなわち仮にホスト名が ubuntu-server だった場合、<br>ubuntu-server.local となる。
+   - Windows 11 側から "<ホスト名>.local" で直接アクセスできる。すなわち仮にホスト名が ubuntu-server だった場合、ubuntu-server.local となる。
 (以後、ubuntu-server.local を例として説明)
 
 3. パッケージ openssh-server の導入
@@ -678,11 +678,11 @@ https://cherryai.com/download
    - "SSH トンネルの実行" をしておくこと。(12-2. の 3. を参照)
 
 1. 下記のページを開く。<br>
-https://cherryai.com/download
+<https://cherryai.com/download>
 
 1. "Windows・x64" > "Download Windows Standard" ボタンをクリック。
 2. ダウンロードしたファイルを開いて、"インストール" をクリック。
-3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、<br>
+3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、
 "Set up another provider" を選択。
 4. "設定" ボタンをクリック。
 5. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
@@ -697,15 +697,15 @@ https://cherryai.com/download
 9.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
 10. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
 11. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
-12. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を<br>
+12. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を
 "Noto Sans JP" 等に変更して、"戻る" を押す。
 13. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
 
 ## 14. Cline (VS Code 拡張機能版) のインストール＆設定<br>　 (クライアント Windows の VS Code 上)
 
 - Visual Studio Code (以後 VS Code) は既にインストール済みとする。
-- Cline は "IDE 拡張機能版" の他に、CLI 版 や デスクトップ版 等がある。また "IDE 拡張機能版" も各 IDE 毎に分かれているが、<br>
-ここでは VS Code 版 を使う。
+- Cline は "IDE 拡張機能版" の他に、CLI 版 や デスクトップ版 等がある。また "IDE 拡張機能版" も各<br>
+IDE 毎に分かれているが、ここでは VS Code 版 を使う。
 
 ### 14-1. VS Code の起動
 
