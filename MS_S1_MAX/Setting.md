@@ -13,8 +13,8 @@
 | AI サーバ | MS-S1 MAX |
 | クライアント | 開発・テスト実行用 Windows11 機 |
 
-また MS-S1 MAX には、新規に SSD (2TB) を用意する。そして OS のインストール後は、以下のような構成になる。<br>
-ただし AI サーバ としては、スロット2 の Windows は使わない。
+また MS-S1 MAX には、新規に SSD (2TB) を用意する。そして OS のインストール後は、以下のような構成になる。ただし AI サーバ としては、<br>
+スロット2 の Windows は使わない。
 
 | スロット | 既存/新規 SSD | インストール OS |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 
 ### 1-2. 主要ソフトウェア (OS 以外)
 
-最終的に、**AI サーバ機 (Ubuntu SSD)** と **クライアント機** には、下記のようなソフトウェアをインストールすることになる。
+最終的に、**AI サーバ機 (Ubuntu SSD)** と **クライアント機** には、下記のようなソフトウェアをインストールすることになる。<br>
 (その他、それに付随したソフトウェアのインストールも必要)
 
 | AI サーバ / クライアント | 主要ソフトウェア |
@@ -66,7 +66,7 @@
 ### 2-3. Windows11 Pro の初期設定
 
 - (私の MS-S1-MAX では) 初期設定の時には、英語キーボードの状態から変わらなかった。
-   - "セキュリティの質問" 時に、答えをカナや漢字で入れる方法が分からなかったので、日本語で<br>記述できない。
+   - "セキュリティの質問" 時に、答えをカナや漢字で入れる方法が分からなかったので、日本語で記述できない。
       - とりあえずココでは適当な答えを英字で入れておいた。
 
 ### 2-4. 初期設定後の操作
@@ -93,9 +93,8 @@
 
 #### 2-4-4. BitLocker を OFF にする
 
-※ Windows11 Pro (24H2 以降) はデフォルトで、BitLocker が ON になっている。<br>
-　 この場合、後で "Windows インストールの SSD" を 1番スロットから2番に移した時 (デュアルブート時)、<br>
-　 Windows を起動すると回復キーを聞いてきて面倒なので、OFF にしておく。
+※ Windows11 Pro (24H2 以降) はデフォルトで、BitLocker が ON になっている。この場合、後で "Windows インストールの SSD" を<br>
+　 1番スロットから2番に移した時 (デュアルブート時)、Windows を起動すると回復キーを聞いてきて面倒なので、OFF にしておく。
 
 1. "スタート" > "設定" > "プライバシーとセキュリティ" > "デバイスの暗号化" の順にクリック。
 2. "デバイスの暗号化" を OFF にする。(しばらく待たされる)
@@ -104,7 +103,7 @@
 
 ※ デュアルブートの設定時、これを行わないとうまくいかない場合がある。
 
-1. "コントロール パネル" > ("ハードウェアとサウンド") > "電源オプション" > "電源ボタンの動作を選択する"<br>をクリック。
+1. "コントロール パネル" > ("ハードウェアとサウンド") > "電源オプション" > "電源ボタンの動作を選択する"をクリック。
 2. "現在利用可能ではない設定を変更します" をクリック。
 3. "高速スタートアップを有効にする(推奨)" のチェックを外す。
 4. "変更の保存" ボタンをクリック。
@@ -137,8 +136,7 @@ https://www.minisforum.com/ja/pages/product-info
 
 ### 3-3. 26H2 へのアップデート
 
-※ 私の MS-S1 MAX では、初期設定したばかりの Windowes11 は 24H2 となっていた。<br>
-　 2026年11月現在、最新の Windowes11 は 26H2 のはず。
+※ 私の MS-S1 MAX では、初期設定したばかりの Windowes11 は 24H2 となっていた。2026年11月現在、最新の Windowes11 は 26H2 のはず。
 
 #### 3-3-1. インストールアシスタントのダウンロード＆実行
 
@@ -172,24 +170,21 @@ https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/94520
 
 ## 4. Ubuntu 26.04.1 LTS インストーラの作成 (Windows 上)
 
-1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い<br>
-(※中身のデータはすべて消去される)
+1. 8GB 以上の USB メモリを用意する。USB 3.2 Gen 1 等、なるべく高速のものが良い (※中身のデータはすべて消去される)
 
-2. 下記から ISO ファイル (Desktop image) をダウンロード。<br>
+1. 下記から ISO ファイル (Desktop image) をダウンロード。<br>
 https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso
 
-3. Rufus (標準)を下記からダウンロードする。<br>
+1. Rufus (標準)を下記からダウンロードする。<br>
 https://rufus.ie/ja/#download
 
-4. USB メモリを、USB 3 以上のポートに接続する。
-5. rufus-X.XX.exe をダブルクリックで起動。
-6. "デバイス" 欄で、先ほど挿した USB メモリが選択されていることを確認。
-7. "ブートの種類" の右側にある "選択" ボタンを押し、事前にダウンロードしておいた Ubuntu 26.04.1 の<br>
-ISOファイルを選ぶ。
-8. その他の設定は、通常 変更しなくて良い。
-9. "スタート" ボタンをクリック。
-10. ステータスバーが "準備完了 (READY)" になり、緑色がいっぱいになったら作成完了。<br>
-Rufus を閉じて USB メモリを安全に取り外す。
+1. USB メモリを、USB 3 以上のポートに接続する。
+2. rufus-X.XX.exe をダブルクリックで起動。
+3. "デバイス" 欄で、先ほど挿した USB メモリが選択されていることを確認。
+4. "ブートの種類" の右側にある "選択" ボタンを押し、事前にダウンロードしておいた Ubuntu 26.04.1 の ISO ファイルを選ぶ。
+5. その他の設定は、通常 変更しなくて良い。
+6. "スタート" ボタンをクリック。
+7.  ステータスバーが "準備完了 (READY)" になり、緑色がいっぱいになったら作成完了。Rufus を閉じて USB メモリを安全に取り外す。
 
 ## 5. Ubuntu 用 "M2 NVMe SSD" への交換
 
@@ -198,8 +193,7 @@ https://www.minisforum.com/ja/pages/product-info
 
 2. MS-S1 MAX の "ユーザーマニュアル" をダウンロード＆実行。
 3. ダウンロードファイルの中から日本語マニュアルを開く。
-4. SSD 交換の項目があるので、元の SSD (Windows インストールの SSD) を外し、空の SSD<br>
-(Ubuntu インストール用) を取り付ける。
+4. SSD 交換の項目があるので、元の SSD (Windows インストールの SSD) を外し、空の SSD (Ubuntu インストール用) を取り付ける。
 
 ## 6. Ubuntu のインストール
 
@@ -239,8 +233,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 ### 7-1. 再装着
 
-- 先程外した元の SSD (Windows インストール済みの SSD) を、2番目の M.2 スロット に装着する。<br>
-2番目のスロットは 1番目より動作速度が遅いので注意。
+- 先程外した元の SSD (Windows インストール済みの SSD) を、2番目の M.2 スロット に装着する。2番目のスロットは 1番目より動作速度が<br>
+遅いので注意。
 
 ### 7-2. 後処理
 
@@ -295,8 +289,7 @@ https://www.minisforum.com/ja/pages/product-info
 
 ## 8. (オマケ) Chrome のインストールおよび AI モードの有効化
 
-私は Chrome 上で Google AI モード を使うことが多いので、Ubuntu でも同じようにしたい。<br>
-そのため以下の操作を行う。
+私は Chrome 上で Google AI モード を使うことが多いので、Ubuntu でも同じようにしたい。そのため以下の操作を行う。
 
 ### 8-1. Chrome のインストール
 
@@ -328,8 +321,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 9-1-1. GPU デバイス (/dev/kfd と /dev/dri) へのアクセス権付与
 
-1. rootless Podman (一般ユーザー権限でのコンテナ実行) で Strix Halo の GPU を使うため、<br>
-ログインユーザーを video と render グループに追加する。具体的には以下のコマンドを実行すればよい。
+1. rootless Podman (一般ユーザー権限でのコンテナ実行) で Strix Halo の GPU を使うため、ログインユーザーを video と render<br>
+グループに追加する。具体的には以下のコマンドを実行すればよい。
    ```
    sudo usermod -aG video,render $USER
    ```
@@ -338,8 +331,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 9-1-2. pipx を使った Hugging Face CLI の導入
 
-- Ubuntu 26.04 では pip install を直接叩くと externally-managed-environment エラーが発生する。<br>
-システムパッケージの pipx を使って隔離環境にインストールすること。
+- Ubuntu 26.04 では pip install を直接叩くと externally-managed-environment エラーが発生する。システムパッケージの pipx を<br>
+使って隔離環境にインストールすること。
   ```
   sudo apt update && sudo apt install -y podman pipx
   pipx ensurepath
@@ -418,7 +411,7 @@ https://www.minisforum.com/ja/pages/product-info
    nano docker-compose.override.yml
    ```
 
-2. docker-compose.override.yml に下記を記述し、保存する。<br>(44 と 990 の部分は 9-3-2. で確認した数字に変える)
+2. docker-compose.override.yml に下記を記述し、保存する。(44 と 990 の部分は 9-3-2. で確認した数字に変える)
    ```
    services:
      engine:
@@ -427,8 +420,8 @@ https://www.minisforum.com/ja/pages/product-info
 
 #### 9-3-4. モデルパスの指定 (.env ファイルの作成)
 
-- 毎回コマンドで HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models と打つ手間を省くため、<br>
-.env ファイル (新規ファイル) にモデルの保存場所を書き込んでおく。
+- 毎回コマンドで HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models と打つ手間を省くため、.env ファイル (新規ファイル) に<br>
+モデルの保存場所を書き込んでおく。
   ```
   cd ~/work/halogen-flash-server
   echo "HALOGEN_MODELS=/home/<ユーザー名>/data/halogen-models" > .env
@@ -535,7 +528,7 @@ https://tukumolog.com/ubuntu-docker-compose-install-2026/
 
 #### 10-4-1. 起動用 GUI アイコン
 
-1. デスクトップ (ファイルマネージャー) に start_halogen.desktop という名のファイルを作り、<br>内容を以下のようにする。
+1. デスクトップ (ファイルマネージャー) に start_halogen.desktop という名のファイルを作り、内容を以下のようにする。
    ```
    [Desktop Entry]
    Type=Application
@@ -550,7 +543,7 @@ https://tukumolog.com/ubuntu-docker-compose-install-2026/
 
 #### 10-4-2. 停止用  GUI アイコン
 
-1. デスクトップ (ファイルマネージャー) に stop_halogen.desktop という名のファイルを作り、<br>内容を以下のようにする。
+1. デスクトップ (ファイルマネージャー) に stop_halogen.desktop という名のファイルを作り、内容を以下のようにする。
    ```
    [Desktop Entry]
    Type=Application
@@ -602,22 +595,22 @@ https://cherryai.com/download
 
 1. "Linux・x64" > "Dev Version" 上で、ダウンロードボタンをクリック。
 2. ダウンロードしたファイルを開いて、アプリセンター上で "インストール" をクリック。
-3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを<br>
-選ぶ必要があるので、"Set up another provider" を選択。
-1. "設定" ボタンをクリック。
-2. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
+3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、<br>
+"Set up another provider" を選択。
+4. "設定" ボタンをクリック。
+5. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
     - API キー： 任意の文字列 (例： dummy)
     - API ホスト： http://localhost:8731/v1
-3. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
+6. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
     - Model ID： halogen
     - Model Name： Halogen Qwen3.8 Flash Next
     - Group Name： halogen
-4. 画面右上のトグルボタンを ON にして、"Next" ボタンをクリック。
-5. 次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
-6.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
-7.  "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
-8.  モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
-9.  チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
+7. 画面右上のトグルボタンを ON にして、"Next" ボタンをクリック。
+8. 次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
+9.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
+10. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
+11. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
+12. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
 
 <br>
 
@@ -644,8 +637,7 @@ https://cherryai.com/download
    hostname
    ```
 
-   - Windows 11 側から "<ホスト名>.local" で直接アクセスできる。<br>
-すなわち仮にホスト名が ubuntu-server だった場合、ubuntu-server.local となる。<br>
+   - Windows 11 側から "<ホスト名>.local" で直接アクセスできる。すなわち仮にホスト名が ubuntu-server だった場合、ubuntu-server.local となる。<br>
 (以後、ubuntu-server.local を例として説明)
 
 3. パッケージ openssh-server の導入
@@ -690,30 +682,30 @@ https://cherryai.com/download
 
 1. "Windows・x64" > "Download Windows Standard" ボタンをクリック。
 2. ダウンロードしたファイルを開いて、"インストール" をクリック。
-3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを<br>
-選ぶ必要があるので、"Set up another provider" を選択。
-1. "設定" ボタンをクリック。
-2. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
+3. Cherry Studio を最初に起動したときは、"Connect CherryIN" と "Set up another provider" のどちらかを選ぶ必要があるので、<br>
+"Set up another provider" を選択。
+4. "設定" ボタンをクリック。
+5. モデルプロバイダー から "OpenAI" を選択し、下記を入力。
     - API キー： 任意の文字列 (例： dummy)
     - API ホスト： http://localhost:8731/v1
-3. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
+6. "Models" > "Sync models" 右の "+" ボタンをクリックし、下記を入力。
     - Model ID： halogen
     - Model Name： Halogen Qwen3.8 Flash Next
     - Group Name： halogen
-4. 画面右上のトグルボタンを ON にして、"Next "ボタンをクリック。
-5.  次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
-6.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
-7.  "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
-8.  モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
-9.  Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の<br>
-"グローバルフォント" を "Noto Sans JP" 等に変更して、"戻る" を押す。
-1.  チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
+7. 画面右上のトグルボタンを ON にして、"Next "ボタンをクリック。
+8.  次の画面で全て "Halogen Qwen3.8 Flash Next" を選んで、"Get Started" ボタンを押す。
+9.  左下の "Setting" ボタンをクリックし、"General" > "Interface language" を "日本語" にする。
+10. "戻る" を押した後、メイン画面で "Cherry Assistant" を選択。
+11. モデルに "Halogen Qwen3.8 Flash Next" を選ぶ。
+12. Windows 版では表示文字のフォントが中国っぽいので、"設定" ボタン > "外観" > "フォント設定" の "グローバルフォント" を "Noto Sans JP" 等に<br>
+変更して、"戻る" を押す。
+13. チャットを始める。(途中、"許可" を複数回クリックする必要があるかも)
 
 ## 14. Cline (VS Code 拡張機能版) のインストール＆設定<br>　 (クライアント Windows の VS Code 上)
 
 - Visual Studio Code (以後 VS Code) は既にインストール済みとする。
-- Cline は "IDE 拡張機能版" の他に、CLI 版 や デスクトップ版 等がある。また "IDE 拡張機能版" も各 IDE 毎に<br>
-分かれているが、ここでは VS Code 版 を使う。
+- Cline は "IDE 拡張機能版" の他に、CLI 版 や デスクトップ版 等がある。また "IDE 拡張機能版" も各 IDE 毎に分かれているが、ここでは<br>
+VS Code 版 を使う。
 
 ### 14-1. VS Code の起動
 
@@ -723,13 +715,13 @@ https://cherryai.com/download
 
 1. "拡張機能" ボタンをクリックして、拡張機能ビューを開く。
 2. 上部の検索バーに Cline と入力。
-3. Marketplace 識別子が saoudrizwan.claude-dev となっている Cline にページで、"インストール" ボタンを<br>クリック。
+3. Marketplace 識別子が saoudrizwan.claude-dev となっている Cline にページで、"インストール" ボタンをクリック。
 4. インストールが完了すると、左側のアクティビティバーにロボットのような Cline のアイコンが追加される。
 
 ### 14-3. Cline の API 接続設定
 
 1. 左バーの "Clineアイコン" をクリックする。
-2. 最初に "How will you use Cline?" のページが表示されるので、"Bring my own API key" を選択し、<br>"Continue" ボタンを押す。
+2. 最初に "How will you use Cline?" のページが表示されるので、"Bring my own API key" を選択し、"Continue" ボタンを押す。
 3. "Configure your provider" のページでは、下記のように設定し、"Continue" ボタンを押す。
     - API Provider： "OpenAI Compatible" を選択
     - Base URL： http://localhost:8731/v1
